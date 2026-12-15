@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>For You Love – Đèn trời Sài Gòn</title>
+<title>For My Love – Đèn trời Sài Gòn</title>
 <meta name="claude:search" content="Hoạt ảnh đèn trời (sky lantern) trên canvas: bầu trời đêm trăng tròn trên thành phố bên sông, nền được vẽ hoàn toàn bằng code canvas, đèn bay lên, tụ thành hình trái tim, rồi thành chữ My love và mở ra một lá thư. Giống các video CSS/JS lãng mạn trên TikTok.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Dancing+Script:wght@600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
@@ -173,8 +173,8 @@ function heartPts(n){
 function textPts(n){
   const o=document.createElement('canvas'),w=o.width=Math.min(W,900),h=o.height=Math.round(w*.45),c=o.getContext('2d');
   const f=s=>`600 ${s}px "Dancing Script",cursive`;let fs=w*.3;c.font=f(fs);
-  fs*=w*.86/c.measureText('Chào các em').width;c.font=f(fs);c.textAlign='center';c.textBaseline='middle';
-  c.fillText('Chào các em',w/2,h/2);
+  fs*=w*.86/c.measureText('Chào 8D').width;c.font=f(fs);c.textAlign='center';c.textBaseline='middle';
+  c.fillText('Chào 8D',w/2,h/2);
   const d=c.getImageData(0,0,w,h).data,a=[];
   for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2)if(d[(y*w+x)*4+3]>128)a.push([(W-w)/2+x,H*.33-h/2+y]);
   const r=Array.from({length:n},(_,i)=>a[Math.floor(i*a.length/n)]);
