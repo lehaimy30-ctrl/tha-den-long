@@ -173,8 +173,8 @@ function heartPts(n){
 function textPts(n){
   const o=document.createElement('canvas'),w=o.width=Math.min(W,900),h=o.height=Math.round(w*.45),c=o.getContext('2d');
   const f=s=>`600 ${s}px "Dancing Script",cursive`;let fs=w*.3;c.font=f(fs);
-  fs*=w*.86/c.measureText('My love').width;c.font=f(fs);c.textAlign='center';c.textBaseline='middle';
-  c.fillText('My love',w/2,h/2);
+  fs*=w*.86/c.measureText('Chào các em').width;c.font=f(fs);c.textAlign='center';c.textBaseline='middle';
+  c.fillText('Chào các em',w/2,h/2);
   const d=c.getImageData(0,0,w,h).data,a=[];
   for(let y=0;y<h;y+=2)for(let x=0;x<w;x+=2)if(d[(y*w+x)*4+3]>128)a.push([(W-w)/2+x,H*.33-h/2+y]);
   const r=Array.from({length:n},(_,i)=>a[Math.floor(i*a.length/n)]);
